@@ -58,8 +58,5 @@ Building scalable backend applications, exploring cloud technologies, and contin
 
 <div align="center">
 
-### ⭐ Thank you for visiting my profile!
-
-*"Code. Learn. Improve. Repeat."*
 
 </div>
