@@ -8,9 +8,7 @@ Software Engineer | Java Backend Developer | Spring Boot | AWS  | Problem Solver
 Building scalable backend applications, exploring cloud technologies, and continuously improving through real-world software development.
 </p>
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=prernamm9&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
+
 
 ---
 
@@ -35,33 +33,8 @@ Building scalable backend applications, exploring cloud technologies, and contin
 
 ---
 
-## 📊 GitHub Statistics
 
-<p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=prernamm9&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prernamm9&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=prernamm9&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=prernamm9&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
----
 
 ## 🤝 Connect With Me
 
