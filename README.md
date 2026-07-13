@@ -1,8 +1,15 @@
 <h1 align="center">Hi 👋, I'm Prerna Malviya</h1>
-<h3 align="center">Software Engineer | Java Backend Developer | Passionate about Building Scalable Applications</h3>
+
+<h3 align="center">
+Software Engineer | Java Backend Developer | Spring Boot | AWS  | Problem Solver
+</h3>
 
 <p align="center">
-I enjoy designing clean, scalable backend systems and solving complex problems using Java and modern technologies. I am passionate about distributed systems, cloud computing, REST APIs, and full-stack development.
+Building scalable backend applications, exploring cloud technologies, and continuously improving through real-world software development.
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=prernamm9&label=Profile%20Views&color=0e75b6&style=flat" />
 </p>
 
 ---
@@ -10,118 +17,76 @@ I enjoy designing clean, scalable backend systems and solving complex problems u
 ## 👩‍💻 About Me
 
 - 💼 Software Engineer at **Capgemini**
-- 🌱 Currently learning **Spring Boot, System Design, Docker & AWS**
-- 💻 Interested in **Backend Development, Cloud Computing and Distributed Systems**
-- 🚀 Building scalable Java applications
-- 📫 Reach me at **your_email@example.com**
-- ⚡ Fun fact: I enjoy solving Data Structures & Algorithms problems.
+- 💻 Passionate about **Backend Development**, **System Design**, and **Cloud Computing**
+- 🌱 Currently learning **Spring Boot, Microservices, Docker, AWS, and Distributed Systems**
+- 🚀 Enjoy building scalable REST APIs and solving real-world engineering problems
+- 📚 Strong foundation in **Data Structures, Algorithms, OOP, DBMS, and Computer Networks**
+- 🎯 Actively working towards building production-quality software
 
 ---
 
-## 🚀 Tech Stack
+## 🛠️ Tech Stack
 
-### Programming Languages
+<p align="left">
 
-- Java
-- C++
-- Python
-- JavaScript
+<img src="https://skillicons.dev/icons?i=java,spring,cpp,python,js,react,html,css,mysql,mongodb,aws,docker,git,github,linux,vscode"/>
 
-### Backend
-
-- Spring Boot
-- REST APIs
-- JDBC
-
-### Frontend
-
-- React
-- HTML
-- CSS
-- JavaScript
-
-### Database
-
-- MySQL
-- MongoDB
-- SQLite
-
-### Cloud & DevOps
-
-- AWS
-- Docker
-- Git
-- GitHub
-- Linux
+</p>
 
 ---
 
-## 📌 Featured Projects
+## 📊 GitHub Statistics
 
-### 🔐 Secure Offline Payment System
+<p align="center">
 
-A secure payment platform capable of processing transactions without internet connectivity using encryption and local synchronization.
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=prernamm9&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-**Tech Stack**
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prernamm9&layout=compact&theme=tokyonight&hide_border=true"/>
 
-Java • SQLite • MySQL • AES/RSA • AWS
+</p>
 
----
+<p align="center">
 
-### 🔗 Distributed URL Shortener
+<img src="https://streak-stats.demolab.com?user=prernamm9&theme=tokyonight&hide_border=true"/>
 
-Scalable URL shortening service with analytics, caching and REST APIs.
-
-**Tech Stack**
-
-Java • Spring Boot • Redis • MySQL
+</p>
 
 ---
 
-### ☁️ Weather Dashboard
+## 📈 Contribution Graph
 
-Real-time weather application using external APIs.
+<p align="center">
 
-**Tech Stack**
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=prernamm9&theme=tokyo-night&hide_border=true"/>
 
-HTML • CSS • JavaScript • REST API
-
----
-
-### 🤖 AI Resume Screening
-
-AI-powered resume analysis system that recommends candidates based on job descriptions.
-
-**Tech Stack**
-
-Python • Machine Learning • Flask
-
----
-
-## 📈 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prernamm9&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prernamm9&layout=compact&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=prernamm9&theme=tokyonight)
-
----
-
-## 🏆 Coding Profiles
-
-- LeetCode
-- HackerRank
-- CodeChef
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-- LinkedIn
-- GitHub
-- Email
+<p align="left">
+
+<a href="https://www.linkedin.com/in/prerna-malviya-567a34229/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:prernamalviya13@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/prernamm9">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</p>
 
 ---
 
-⭐ Thanks for visiting my profile!
+<div align="center">
+
+### ⭐ Thank you for visiting my profile!
+
+*"Code. Learn. Improve. Repeat."*
+
+</div>
