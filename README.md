@@ -1,62 +1,29 @@
-<h1 align="center">Hi 👋, I'm Prerna Malviya</h1>
+# Hi, I'm Prerna Malviya 👋
 
-<h3 align="center">
-Software Engineer | Java Backend Developer | Spring Boot | AWS  | Problem Solver
-</h3>
+I'm a software engineer focused on Java backend development. At Capgemini, I worked on REST APIs and database queries using Spring Boot and MySQL. I'm currently looking for backend engineering roles.
 
-<p align="center">
-Building scalable backend applications, exploring cloud technologies, and continuously improving through real-world software development.
-</p>
+I like building small experiments around questions I run into while writing software. For example, if a payment goes through but the client never gets a response, how do you let the user retry without charging them twice?
 
+## Selected projects
 
+### [RelayPay](https://github.com/prernamm9/RelayPay) · Java, Spring Boot, PostgreSQL
 
----
+A wallet simulator that queues signed payment requests offline and settles them when the connection returns. I used a double-entry ledger and payment IDs to keep retries from moving money twice.
 
-## 👩‍💻 About Me
+[One concurrency test](https://github.com/prernamm9/RelayPay/blob/main/src/test/java/pay/LedgerTest.java) sends 24 requests for ₹1,000 each from a wallet holding ₹10,000. It checks that exactly 10 succeed and the balance ends at zero.
 
-- 💼 Software Engineer at **Capgemini**
-- 💻 Passionate about **Backend Development**, **System Design**, and **Cloud Computing**
-- 🌱 Currently learning **Spring Boot, Microservices, Docker, AWS, and Distributed Systems**
-- 🚀 Enjoy building scalable REST APIs and solving real-world engineering problems
-- 📚 Strong foundation in **Data Structures, Algorithms, OOP, DBMS, and Computer Networks**
-- 🎯 Actively working towards building production-quality software
+### [Book API](https://github.com/prernamm9/book-api) · Spring Boot, Jsoup
 
----
+I turned the HTML pages of Books to Scrape into a REST API. You can look up a book, search by title or browse the catalogue 20 books at a time.
 
-## 🛠️ Tech Stack
+### [Smart Task Organizer](https://github.com/prernamm9/smartaskorganizer) · Java
 
-<p align="left">
+A command-line task manager that saves tasks to a local file and loads them again on startup.
 
-<img src="https://skillicons.dev/icons?i=java,spring,cpp,python,js,react,html,css,mysql,mongodb,aws,docker,git,github,linux,vscode"/>
+## Tools I use
 
-</p>
+- **Backend** — Java, Spring Boot, Spring Data JPA, SQL
+- **Data and messaging** — MySQL, PostgreSQL, Redis, Kafka
+- **Testing and development** — JUnit, Mockito, Postman, Git, Maven, Docker
 
----
-
-
-
-
-## 🤝 Connect With Me
-
-<p align="left">
-
-<a href="https://www.linkedin.com/in/prerna-malviya-567a34229/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:prernamalviya13@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/prernamm9">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</p>
-
----
-
-<div align="center">
-
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/prerna-malviya-567a34229/) · [Email](mailto:prernamalviya13@gmail.com)
