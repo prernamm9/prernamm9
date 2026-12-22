@@ -1,37 +1,23 @@
-# Prerna Malviya
+# Hi, I’m Prerna Malviya 👋
 
-**Backend software engineer** · Java, Spring Boot and SQL · [LinkedIn](https://www.linkedin.com/in/prerna-malviya-567a34229/) · [Email](mailto:prernamalviya13@gmail.com)
+**Backend engineer** · Java & Spring Boot · [LinkedIn](https://www.linkedin.com/in/prerna-malviya-567a34229/) · [Email](mailto:prernamalviya13@gmail.com)
 
-At Capgemini, I built REST APIs with Spring Boot and optimised MySQL queries. I’m open to backend engineering roles.
+I build APIs and backend systems. At Capgemini, I worked on Spring Boot services and MySQL query optimisation. I’m interested in what happens when a payment is retried, two people claim the same item, or a hospital has one slot left.
 
-A question that keeps coming up in my projects is **what happens when two requests arrive at the same time?** Here’s how I’ve explored it in payments, routing and search.
+## Projects
 
-## Selected projects
+| Project | What you can try | Stack |
+| --- | --- | --- |
+| [**RelayPay**](https://github.com/prernamm9/RelayPay) | Queue a simulated payment offline, reconnect and retry it without a second debit. | Java, Spring Boot, PostgreSQL, Kafka |
+| [**EchoFind**](https://github.com/prernamm9/EchoFind) | Find a lost item by photo or description, then review a claim before sharing contact details. | Python, FastAPI, CLIP, FAISS |
+| [**LifeLane**](https://github.com/prernamm9/LifeLane) | Compare ambulance routes on Mumbai’s road network and reserve a hospital slot in a dispatch simulation. | Java 21, H2, OpenStreetMap |
 
-### [RelayPay](https://github.com/prernamm9/RelayPay) · Offline payment simulator
+## [One slot, 40 requests](https://github.com/prernamm9/prernamm9/tree/main/backend-lab)
 
-A browser queues signed payments while offline. When it reconnects, the server uses payment IDs to prevent duplicate debits and locks wallets in a consistent order before moving funds.
+Can a system record just one owner and still confirm 40 bookings? I wrote a small Java experiment that forces the race, then fixes it with a single atomic operation.
 
-[Ledger test](https://github.com/prernamm9/RelayPay/blob/main/src/test/java/pay/LedgerTest.java) · 24 simultaneous ₹1,000 payments compete for ₹10,000. Exactly 10 should succeed.
+[Run the experiment](https://github.com/prernamm9/prernamm9/tree/main/backend-lab#run-the-experiment) · [Read the Java code](https://github.com/prernamm9/prernamm9/blob/main/backend-lab/LastSlot.java) · [See the HTTP test in LifeLane](https://github.com/prernamm9/LifeLane/blob/main/tests/check.py)
 
-`Java` `Spring Boot` `PostgreSQL` `Kafka` `Redis`
+---
 
-### [LifeLane](https://github.com/prernamm9/LifeLane) · Mumbai ambulance dispatch simulator
-
-LifeLane compares routes over Mumbai’s road network and reserves a simulated hospital slot until handover. Dispatchers, drivers and hospitals can follow the same trip from different views.
-
-[Reservation test](https://github.com/prernamm9/LifeLane/blob/main/tests/check.py) · 40 requests compete for one cardiac care slot. Only one should get it.
-
-`Java 21` `H2` `OpenStreetMap`
-
-### [EchoFind](https://github.com/prernamm9/EchoFind) · Lost and found search
-
-Search by photo, description, neighbourhood and date. An optional CLIP and FAISS pipeline ranks similar items. The person who posted the report reviews private evidence before either side sees contact details.
-
-[Claim tests](https://github.com/prernamm9/EchoFind/blob/main/test_app.py) · If two approvals arrive together, only one claimant should receive the poster’s contact details. [View CI runs](https://github.com/prernamm9/EchoFind/actions)
-
-`Python` `FastAPI` `SQLite` `CLIP` `FAISS`
-
-## More work
-
-[Book API](https://github.com/prernamm9/book-api) · A Spring Boot and Jsoup service that turns HTML book listings into a searchable, paginated REST API.
+B.Tech in Computer Science, 2024 · Open to backend engineering roles
