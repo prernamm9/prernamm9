@@ -1,29 +1,37 @@
-# Hi, I'm Prerna Malviya 👋
+# Prerna Malviya
 
-I'm a software engineer focused on Java backend development. At Capgemini, I worked on REST APIs and database queries using Spring Boot and MySQL. I'm currently looking for backend engineering roles.
+**Backend software engineer** · Java, Spring Boot and SQL · [LinkedIn](https://www.linkedin.com/in/prerna-malviya-567a34229/) · [Email](mailto:prernamalviya13@gmail.com)
 
-I like building small experiments around questions I run into while writing software. For example, if a payment goes through but the client never gets a response, how do you let the user retry without charging them twice?
+At Capgemini, I built REST APIs with Spring Boot and optimised MySQL queries. I’m open to backend engineering roles.
+
+A question that keeps coming up in my projects is **what happens when two requests arrive at the same time?** Here’s how I’ve explored it in payments, routing and search.
 
 ## Selected projects
 
-### [RelayPay](https://github.com/prernamm9/RelayPay) · Java, Spring Boot, PostgreSQL
+### [RelayPay](https://github.com/prernamm9/RelayPay) · Offline payment simulator
 
-A wallet simulator that queues signed payment requests offline and settles them when the connection returns. I used a double-entry ledger and payment IDs to keep retries from moving money twice.
+A browser queues signed payments while offline. When it reconnects, the server uses payment IDs to prevent duplicate debits and locks wallets in a consistent order before moving funds.
 
-[One concurrency test](https://github.com/prernamm9/RelayPay/blob/main/src/test/java/pay/LedgerTest.java) sends 24 requests for ₹1,000 each from a wallet holding ₹10,000. It checks that exactly 10 succeed and the balance ends at zero.
+[Ledger test](https://github.com/prernamm9/RelayPay/blob/main/src/test/java/pay/LedgerTest.java) · 24 simultaneous ₹1,000 payments compete for ₹10,000. Exactly 10 should succeed.
 
-### [Book API](https://github.com/prernamm9/book-api) · Spring Boot, Jsoup
+`Java` `Spring Boot` `PostgreSQL` `Kafka` `Redis`
 
-I turned the HTML pages of Books to Scrape into a REST API. You can look up a book, search by title or browse the catalogue 20 books at a time.
+### [LifeLane](https://github.com/prernamm9/LifeLane) · Mumbai ambulance dispatch simulator
 
-### [Smart Task Organizer](https://github.com/prernamm9/smartaskorganizer) · Java
+LifeLane compares routes over Mumbai’s road network and reserves a simulated hospital slot until handover. Dispatchers, drivers and hospitals can follow the same trip from different views.
 
-A command-line task manager that saves tasks to a local file and loads them again on startup.
+[Reservation test](https://github.com/prernamm9/LifeLane/blob/main/tests/check.py) · 40 requests compete for one cardiac care slot. Only one should get it.
 
-## Tools I use
+`Java 21` `H2` `OpenStreetMap`
 
-- **Backend** — Java, Spring Boot, Spring Data JPA, SQL
-- **Data and messaging** — MySQL, PostgreSQL, Redis, Kafka
-- **Testing and development** — JUnit, Mockito, Postman, Git, Maven, Docker
+### [EchoFind](https://github.com/prernamm9/EchoFind) · Lost and found search
 
-[LinkedIn](https://www.linkedin.com/in/prerna-malviya-567a34229/) · [Email](mailto:prernamalviya13@gmail.com)
+Search by photo, description, neighbourhood and date. An optional CLIP and FAISS pipeline ranks similar items. The person who posted the report reviews private evidence before either side sees contact details.
+
+[Claim tests](https://github.com/prernamm9/EchoFind/blob/main/test_app.py) · If two approvals arrive together, only one claimant should receive the poster’s contact details. [View CI runs](https://github.com/prernamm9/EchoFind/actions)
+
+`Python` `FastAPI` `SQLite` `CLIP` `FAISS`
+
+## More work
+
+[Book API](https://github.com/prernamm9/book-api) · A Spring Boot and Jsoup service that turns HTML book listings into a searchable, paginated REST API.
